@@ -5,9 +5,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <item><title>提醒清单 3.0.4</title>
 <sparkle:version>48</sparkle:version><sparkle:shortVersionString>3.0.4</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description>「关于」新增英文名 Better Todo 和应用介绍，版本与发布日期更小。将指针停在版本号上可查看构建号。沿用已有清单和外观设置。本机签名测试版，未经 Apple 公证。</description>
+<description sparkle:descriptionFormat="plain-text">1、「关于」新增英文名 Better Todo 和一句应用介绍。
+2、调小了版本号和发布日期的字号。
+3、将鼠标停在版本号上，即可查看构建号。</description>
 <enclosure url="https://raw.githubusercontent.com/fying1010/better-desktop-todo/c8bfffcb3fd14960ef0ff68b68f50e5afdf23e00/updates/BetterTodo-3.0.4-48.zip" sparkle:edSignature="TGhEB2dNnvS1saL47oSvqaBYafSQB5wOtFhd/73FRC79q9Exm50eNLVz0n5n+kDR5u58cSmpMtnxiVf0ukjRAA==" length="4245343" type="application/octet-stream"></enclosure>
 </item></channel></rss><!-- sparkle-signatures:
-edSignature: KYAsUuK6qfXy1APR3sdjc0m8jBx5HHOXKQzk3YONIh6D9ktkpd3nfBApmKBVwtBqbx0RYrIXz2Qqu1e3TuiUDQ==
-length: 1295
+edSignature: GcfTu6lGUswu+OJdjxpyDVU7aGM3NiiJ/Y1is8iv6QsTjeRpqePWLzNe8Q4OE3N/EZdPhz8G4plP6/YIkZ+9CA==
+length: 1293
 -->
