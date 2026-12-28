@@ -2,13 +2,16 @@
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><title>提醒清单</title><sparkle:bundleIdentifier>app.reminderlist.desktop</sparkle:bundleIdentifier>
-<item><title>提醒清单 3.0.5</title>
-<sparkle:version>49</sparkle:version><sparkle:shortVersionString>3.0.5</sparkle:shortVersionString>
+<item><title>提醒清单 3.0.6</title>
+<sparkle:version>52</sparkle:version><sparkle:shortVersionString>3.0.6</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description><![CDATA[1、点击主窗口右下角的 ⓘ，在版本号旁就能检查更新。<br/>
-2、更新说明改为逐条编号，方便快速浏览。]]></description>
-<enclosure url="https://raw.githubusercontent.com/fying1010/better-desktop-todo/ab33d887d820df52d9c5adc606b87b93292b0bf2/updates/BetterTodo-3.0.5-49.zip" sparkle:edSignature="xkdwMeOo7Mo9qpJYOGCGQGL62/aqRPGzrrATyvP1UTxp7wBfMnIAA6gUwalLTT93RxxNJNY+u8s/OGUGsKc6BA==" length="4252197" type="application/octet-stream"></enclosure>
+<description><![CDATA[1、透明模式调到 0% 时，桌面清单不再留下一圈暗边。<br/>
+2、拖动日期、标题、任务文字、行间或底部空白，都能移动整张清单。<br/>
+3、可移动处显示四向箭头，拖动时变成抓手，四边和四角仍显示缩放箭头。<br/>
+4、在兼容的 Mac 上自动读取「提醒事项」中的母子关系。子任务同字号缩进，点击右侧进度和箭头展开或收起。<br/>
+5、「关于」显示已识别的原生子任务数量。手动分组保存在本机。]]></description>
+<enclosure url="https://raw.githubusercontent.com/fying1010/better-desktop-todo/40fe433ce5a29905c7a82943a8a91a4211fd6824/updates/BetterTodo-3.0.6-52.zip" sparkle:edSignature="sI3JFeRkyki1zfUhPgyinemmX+i1s6ugg6OkxXO9kbpU2VGj7w6xYS3ytJEMzs9gYzqehdDtU97bNyCUP/UODg==" length="4397693" type="application/octet-stream"></enclosure>
 </item></channel></rss><!-- sparkle-signatures:
-edSignature: jz+d+XrHeLdHMqaeQhN7jSEZUWjjVwHBQAA0NccXmBgNsttBDKJZo6i/ryr8jmZrJ5Vjl1IIckiHsy5GGY/6AQ==
-length: 1227
+edSignature: PHGvie2nPuhMcPR+kOCbvYmhJ+3awIekpFz+2PTZxuK+m3EmM2oYE9tNzB77eOdISC8Dr1C2f8cTl+D02WM6AA==
+length: 1613
 -->
