@@ -2,14 +2,14 @@
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
 <channel><title>提醒清单</title><sparkle:bundleIdentifier>app.reminderlist.desktop</sparkle:bundleIdentifier>
-<item><title>提醒清单 3.0.7</title>
-<sparkle:version>53</sparkle:version><sparkle:shortVersionString>3.0.7</sparkle:shortVersionString>
+<item><title>提醒清单 3.0.8</title>
+<sparkle:version>54</sparkle:version><sparkle:shortVersionString>3.0.8</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description><![CDATA[1、桌面清单只在日期和标题两行允许拖动，操作任务文字或下方空白时，清单不再跟着移动。四边和四角仍可调整大小。<br/>
-2、双击未完成的任务文字，或右键选择「编辑文字」，即可在清单顶部修改。回车保存，Esc 取消。<br/>
-3、修改后的文字会同步到苹果「提醒事项」，保留截止时间和优先级。若原任务已发生变化，会提示你重新确认。]]></description>
-<enclosure url="https://raw.githubusercontent.com/fying1010/better-desktop-todo/65e5dcc5845032fa65891c7f7a0fffa04d6b080b/updates/BetterTodo-3.0.7-53.zip" sparkle:edSignature="jJJilmPizk1GKEhEnmt2Y4p5gQGDcXDu750JBeL5XtmFvYIwaHwSJnsy/gUuOzB8mi2Oj4p5puqTsDYbRjkEBg==" length="4432720" type="application/octet-stream"></enclosure>
+<description><![CDATA[1、开启「自动检查更新」后，每次启动提醒清单都会在后台检查新版本。<br/>
+2、应用在后台运行时，重新打开主窗口也会检查更新。距离上次检查不足 15 分钟时会跳过，避免重复请求。<br/>
+3、没有新版时保持安静。发现新版后，由你决定是否下载安装。关闭自动检查后，仍可手动检查。]]></description>
+<enclosure url="https://raw.githubusercontent.com/fying1010/better-desktop-todo/de13cb2d8f8e457950c6909f840ee17079d9d5e2/updates/BetterTodo-3.0.8-54.zip" sparkle:edSignature="QE0a3SoVqn+tf0DVOz7ZbeRyL1jy/dUbFYPWw3XJLSkpjfG2NU9EmPiS1cW95V1cPZRvhBOhatUgla4/giAuDQ==" length="4438012" type="application/octet-stream"></enclosure>
 </item></channel></rss><!-- sparkle-signatures:
-edSignature: 7Rnj6s1HANkXWJ7I5iOMrEumG36+joeSFQe1BBgR+X0+aEKQVF5YK6B/Ip6syUBqi8VvTHKRuh7pQNX3OX3YAw==
-length: 1543
+edSignature: glYPAEiZpFM/mYl8A03WcsVxQhSenN12GDvnYhQVTbJ0orxw12m/AYGEndacogIIejZc6JpaqM9T/57cI9utCA==
+length: 1471
 -->
